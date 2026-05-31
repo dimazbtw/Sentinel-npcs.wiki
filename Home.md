@@ -25,6 +25,6 @@ packets sent to players within range, so it stays light even with hundreds of NP
 |---|---|
 | Server | Spigot / Paper / **Folia** 1.20.1 – 1.21.x · Java 17+ |
 | Required | [PacketEvents](https://modrinth.com/plugin/packetevents) (free) |
-| Optional | PlaceholderAPI · Vault · DecentHolograms · ItemsAdder · ModelEngine R4 |
+| Optional | PlaceholderAPI · Vault · DecentHolograms · ItemsAdder/Nexo · ModelEngine R4 |
 
 Players need nothing — everything is server-side packets.
