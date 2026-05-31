@@ -38,4 +38,5 @@ one. The key is validated **locally** — no internet required. One key per purc
 | **Vault** | the `MONEY:` action gate (charge players) |
 | **DecentHolograms** | alternative hologram renderer (`holograms.provider: decentholograms`) |
 | **ItemsAdder** | `:fontimage:` support in holograms and action text |
+| **Nexo** | glyph / emoji placeholder support in holograms and action text |
 | **ModelEngine (R4)** | the `MODEL_ENGINE` NPC type |

@@ -43,4 +43,4 @@ PLACEHOLDER <%papi% OP value>    # continue if true (OP: >= <= == != > <  or  co
 /npc action right add SOUND ENTITY_PLAYER_LEVELUP 1 1
 ```
 
-All action text supports `&` colors, PlaceholderAPI, and ItemsAdder font images.
+All action text supports `&` colors, PlaceholderAPI, and **ItemsAdder / Nexo** glyph placeholders.

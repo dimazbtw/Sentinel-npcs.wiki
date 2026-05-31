@@ -15,3 +15,6 @@ no hologram plugin required.
 The packet renderer (`holograms.provider: packet`, default) needs no plugin, resolves
 **PlaceholderAPI per viewer**, **follows walking NPCs**, and **works on Folia**. Set
 `provider: decentholograms` to use DecentHolograms instead.
+
+Hologram text also supports `&` / hex colors and **ItemsAdder / Nexo** glyph placeholders (e.g.
+`:emoji:`) when those plugins are installed.
