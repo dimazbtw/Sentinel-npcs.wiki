@@ -11,24 +11,28 @@ Sentinel-NPCs is built on PacketEvents and will not start without it.
 
 ## 2. Install Sentinel-NPCs
 
-1. Drop `Sentinel-NPCs.jar` into `plugins/`.
-2. Start the server once — it generates `plugins/Sentinel-NPCs/config.yml`.
-3. **Paste your license key** into `config.yml` (see below).
-4. Restart, or `/npc reload`.
+1. Drop the `Sentinel-NPCs.jar` from your BuiltByBit purchase into `plugins/`.
+2. Start the server.
 
-Run `/npc` in-game to open the editor, or `/npc create player greeter` for your first NPC.
+That's it. The jar you download from BuiltByBit is **automatically licensed to your account** — there
+is no key to paste. Run `/npc` in-game to open the editor, or `/npc create player greeter` for your
+first NPC.
 
-## License
+## Licensing
 
-Sentinel-NPCs uses a single license key:
+You normally do **nothing** here. The copy you download from your BuiltByBit purchase is tied to your
+account automatically, so it just works — leave `license` in `config.yml` blank.
+
+A license key is only for **off-platform** copies. If you ever obtain the plugin outside BuiltByBit
+and the seller issues you a key, paste it into `config.yml`:
 
 ```yaml
 license: 'your-key-here'
 ```
 
-On a valid key the console shows `License key accepted — thank you for your purchase!`. If the key
-is missing or wrong, the plugin disables itself (the server keeps running) until you set a valid
-one. The key is validated **locally** — no internet required. One key per purchase; keep it private.
+A copy that is neither a genuine BuiltByBit download nor carrying a valid key disables itself (the
+server keeps running) — that's the anti-piracy guard, and it won't affect a real purchase. Validation
+is fully **local** — no internet required. Leaked copies are traceable to the original buyer.
 
 ## Optional integrations (auto-detected)
 
